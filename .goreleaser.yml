@@ -1,0 +1,44 @@
+project_name: just-storage-go-sdk
+
+builds:
+  - id: sdk
+    main: .
+    binary: just-storage-go-sdk
+    goos:
+      - linux
+      - darwin
+      - windows
+    goarch:
+      - amd64
+      - arm64
+    skip: true  # This is a library, not a binary
+
+archives: []
+
+release:
+  mode: replace
+  header: |
+    ## Changes
+  footer: |
+    ---
+    Full Changelog: https://github.com/just-storage/go-sdk/compare/{{ .PreviousTag }}...{{ .Tag }}
+
+changelog:
+  sort: asc
+  filters:
+    exclude:
+      - '^docs:'
+      - '^test:'
+      - '^chore:'
+
+snapshot:
+  name_template: "{{ .Tag }}-next"
+
+dockers:
+  - skip: true
+
+checksum:
+  name_template: 'checksums.txt'
+
+nfpms: []
+

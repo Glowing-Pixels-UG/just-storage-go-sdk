@@ -1,5 +1,9 @@
 # JustStorage Go SDK
 
+[![CI](https://github.com/Glowing-Pixels-UG/just-storage-go-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/Glowing-Pixels-UG/just-storage-go-sdk/actions/workflows/ci.yml)
+[![Release](https://github.com/Glowing-Pixels-UG/just-storage-go-sdk/actions/workflows/release.yml/badge.svg)](https://github.com/Glowing-Pixels-UG/just-storage-go-sdk/actions/workflows/release.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/just-storage/go-sdk.svg)](https://pkg.go.dev/github.com/just-storage/go-sdk)
+
 A production-ready Go client library for the JustStorage object storage service.
 
 ## Features
@@ -28,7 +32,7 @@ import (
     "fmt"
     "io"
     "os"
-    
+
     "github.com/just-storage/go-sdk"
 )
 
@@ -215,6 +219,7 @@ if err != nil {
 ```
 
 Error types include:
+
 - `Code`: Error code (e.g., "NOT_FOUND", "UNAUTHORIZED")
 - `Message`: Human-readable message
 - `Details`: Additional error details
@@ -271,6 +276,7 @@ metadata, err := client.DownloadToWriter(ctx, objectID, tenantID, writer)
 ## Object Status
 
 Objects transition through states:
+
 - `WRITING`: Upload in progress
 - `COMMITTED`: Available for download
 - `DELETING`: Deletion requested
@@ -289,6 +295,7 @@ Only `COMMITTED` objects are visible in list/download operations.
 ## Examples
 
 See the `examples/` directory for complete examples:
+
 - `upload_example.go`: Upload a file
 - `download_example.go`: Download and save a file
 - `list_example.go`: List and paginate objects
@@ -301,4 +308,3 @@ See LICENSE file for details.
 ## Contributing
 
 Contributions welcome! Please see CONTRIBUTING.md for guidelines.
-

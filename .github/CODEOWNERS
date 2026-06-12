@@ -1,0 +1,13 @@
+# Default owners for everything in the repo
+
+* @damirmukimov
+
+# Specific ownership patterns
+
+/.github/ @damirmukimov
+/go.mod @damirmukimov
+/go.sum @damirmukimov
+
+# Protect CODEOWNERS itself
+
+/.github/CODEOWNERS @damirmukimov

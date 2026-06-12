@@ -308,3 +308,13 @@ See LICENSE file for details.
 ## Contributing
 
 Contributions welcome! Please see CONTRIBUTING.md for guidelines.
+
+---
+
+## Related projects
+
+- Main repository: [Glowing-Pixels-UG/just-storage](https://github.com/Glowing-Pixels-UG/just-storage)
+- SDKs:
+  - Node: [just-storage-node-sdk](https://github.com/Glowing-Pixels-UG/just-storage-node-sdk)
+  - Python: [just-storage-python-sdk](https://github.com/Glowing-Pixels-UG/just-storage-python-sdk)
+  - Go: [just-storage-go-sdk](https://github.com/Glowing-Pixels-UG/just-storage-go-sdk)
